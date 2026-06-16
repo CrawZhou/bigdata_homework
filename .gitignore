@@ -1,5 +1,5 @@
-
 *.csv
+*.png
 *.parquet
 *.pq
 *.arrow
@@ -51,7 +51,7 @@ logs/
 
 
 
-dead_letter.log
+.dead_letter.log
 chaos_metrics.csv
 
 
@@ -65,4 +65,5 @@ chaos_metrics.csv
 *.pkl
 *.model
 *.h5
-*.ckpt*.pdf
+*.ckpt
+*.pdf
