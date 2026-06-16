@@ -65,4 +65,4 @@ chaos_metrics.csv
 *.pkl
 *.model
 *.h5
-*.ckpt
+*.ckpt*.pdf
