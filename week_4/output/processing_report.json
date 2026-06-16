@@ -1,0 +1,17 @@
+{
+  "processing_time": "38.91 秒",
+  "total_rows": 100150712,
+  "unique_users": 987994,
+  "funnel_analysis": {
+    "pv_users": 984114,
+    "interact_users": 855502,
+    "buy_users": 600279,
+    "pv_to_interact_rate": "86.93%",
+    "interact_to_buy_rate": "70.17%",
+    "total_conversion_rate": "61.00%"
+  },
+  "output_info": {
+    "file_path": "output/simple_processed_data.parquet",
+    "file_size_mb": "974.81 MB"
+  }
+}
